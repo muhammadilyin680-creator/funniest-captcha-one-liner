@@ -1,1 +1,0 @@
-# funniest-captcha-one-liner
